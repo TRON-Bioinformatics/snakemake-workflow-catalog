@@ -83977,30 +83977,6 @@
   {
     "config_readme": null,
     "data_format": 3,
-    "description": "Code and data used to populate the climate services knowledge graph for the HACID project",
-    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/rules/cf_standard_names.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/rules/cordex_cmip5.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/rules/consolidate.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/rules/ukcp18.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/rules/cmor_tables.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpev3hvuvh/workflow/rules/cordex_domains.smk\":  Formatted content is different from original\n[INFO] 7 file(s) would be changed \ud83d\ude2c\n[INFO] 7 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
-    "full_name": "hacid-project/climate-services-kg",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nInvalidPluginException in file \"/tmp/tmpev3hvuvh/workflow/Snakefile\", line 36:\nError loading Snakemake plugin git: The package snakemake-storage-plugin-git is not installed.\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 3,
-    "topics": [],
-    "updated_at": 1793291377.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
     "description": "This project analyzes spinal fluid immune cells and tumor DNA to find hidden matches that may explain why some cancers trigger the immune system to mistakenly attack the brain and nerves.",
     "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpb281swp0/workflow/rules/05_wetlab_export.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpb281swp0/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpb281swp0/workflow/rules/02_candidate_pairing.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpb281swp0/workflow/rules/04_risk_scoring.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpb281swp0/workflow/rules/03_structure_prediction.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpb281swp0/workflow/rules/01_ingest_qc.smk\":  Formatted content is different from original\n[INFO] 6 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
     "full_name": "hadbierox196/csf-tcr-mimicry-discovery",
@@ -84025,54 +84001,6 @@
       "tcr-pmhc"
     ],
     "updated_at": 1783397666.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpi11p1uj7/workflow/rules/call.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpi11p1uj7/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpi11p1uj7/workflow/rules/preprocess.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpi11p1uj7/workflow/rules/report.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpi11p1uj7/workflow/rules/validate.smk\":  Formatted content is different from original\n[INFO] 5 file(s) would be changed \ud83d\ude2c\n[INFO] 1 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
-    "full_name": "hadish-bekuretsion/pfvarx",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nSamplesheet validation failed: {'path': 'data/prepared/samples.tsv', 'role': 'samplesheet', 'detected_type': 'tsv', 'issues': [{'level': 'FAIL', 'code': 'SAMPLESHEET_MISSING', 'message': 'Samplesheet not found: data/prepared/samples.tsv', 'field': None}], 'metadata': {}, 'status': 'FAIL', 'ok': False}\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1792761502.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": null,
-    "formatting": "[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/rules/l4_annotation.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] \n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/rules/l3_cohort.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/rules/l1_umi.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/rules/l5_downstream.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/rules/l1_align.smk\":  Formatted content is different from original\n[INFO] 7 file(s) would be changed \ud83d\ude2c\n[INFO] 3 file(s) would be left unchanged \ud83c\udf89\n\nsnakefmt version: 0.11.5",
-    "full_name": "hadish-bekuretsion1/PfVarX",
-    "latest_release": "v0.0.0",
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nModuleNotFoundError in file \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/Snakefile\", line 8:\nNo module named 'pfvarx'\n  File \"/tmp/tmpuc3154ve/hadish-bekuretsion1-PfVarX-d30019c/workflow/Snakefile\", line 8, in <module>\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1795773714.0,
     "wrappers": {}
   },
   {
@@ -86672,30 +86600,6 @@
     "subscribers_count": 1,
     "topics": [],
     "updated_at": 1764756040.0,
-    "wrappers": {}
-  },
-  {
-    "config_readme": null,
-    "data_format": 3,
-    "description": "A snakemake pipeline for fine-mapping protein QTLs using SuSiE",
-    "formatting": "[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/combine_res.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/query_gwas.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/subset_gwas.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/extrating_pheno.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/common.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/compute_ld.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/return_config.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/finemapping.smk\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/Snakefile\":  Formatted content is different from original\n[DEBUG] \n[DEBUG] In file \"/tmp/tmpitilfw_j/workflow/rules/subset_pgen.smk\":  Formatted content is different from original\n[INFO] 10 file(s) would be changed \ud83d\ude2c\n\nsnakefmt version: 0.11.5",
-    "full_name": "ht-diva/pqtl_susie",
-    "latest_release": null,
-    "linting": "/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography\n  warnings.warn(\nFileNotFoundError in file \"/tmp/tmpitilfw_j/workflow/rules/common.smk\", line 9:\n[Errno 2] No such file or directory: 'config/believe_nohla_bgen.csv'\n  File \"/tmp/tmpitilfw_j/workflow/rules/common.smk\", line 9, in <module>\n  File \"/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/pandas/io/parsers/readers.py\", line 1026, in read_csv\n  File \"/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/pandas/io/parsers/readers.py\", line 620, in _read\n  File \"/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/pandas/io/parsers/readers.py\", line 1620, in __init__\n  File \"/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/pandas/io/parsers/readers.py\", line 1880, in _make_engine\n  File \"/home/runner/work/snakemake-workflow-catalog/snakemake-workflow-catalog/.pixi/envs/default/lib/python3.13/site-packages/pandas/io/common.py\", line 873, in get_handle\n",
-    "mandatory_flags": [],
-    "non_standardized_reason": [
-      "no .snakemake-workflow-catalog.yml found in repo root",
-      "no config/README.md found in repo root"
-    ],
-    "report": false,
-    "rulegraph": null,
-    "schemas": null,
-    "software_stack_deployment": null,
-    "standardized": false,
-    "stargazers_count": 0,
-    "subscribers_count": 0,
-    "topics": [],
-    "updated_at": 1793579924.0,
     "wrappers": {}
   },
   {
