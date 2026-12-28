@@ -6277,7 +6277,7 @@
   },
   {
     "full_name": "YeoLab/repetitive-element-mapping",
-    "updated_at": 1786361175.0
+    "updated_at": 1797948636.0
   },
   {
     "full_name": "YeoLab/skipper",
@@ -10444,6 +10444,10 @@
     "updated_at": 1773743387.0
   },
   {
+    "full_name": "feralcloudshaft/dyetpo",
+    "updated_at": 1797986278.0
+  },
+  {
     "full_name": "fesedebe/ScanSCN",
     "updated_at": 1757470854.0
   },
@@ -10490,6 +10494,10 @@
   {
     "full_name": "fischuu/Snakebite-GBS",
     "updated_at": 1773229196.0
+  },
+  {
+    "full_name": "fischuu/Snakebite-miRNA",
+    "updated_at": 1797853611.0
   },
   {
     "full_name": "fischuu/eggnog7_annotator",
@@ -19381,6 +19389,6 @@
   },
   {
     "full_name": "zyllifeworld/clindet",
-    "updated_at": 1784461366.0
+    "updated_at": 1796373437.0
   }
 ]
